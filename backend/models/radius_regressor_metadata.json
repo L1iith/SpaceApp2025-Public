@@ -1,0 +1,43 @@
+{
+  "model_type": "XGBoostRegressor",
+  "target": "planetary_radius_earth_radii",
+  "version": "1.0.0",
+  "feature_names": [
+    "koi_depth",
+    "planet_star_radius_ratio",
+    "koi_period",
+    "koi_duration",
+    "koi_ingress",
+    "koi_impact",
+    "koi_srad",
+    "koi_smass",
+    "koi_slogg",
+    "koi_model_snr",
+    "duration_period_ratio",
+    "log_depth",
+    "stellar_density"
+  ],
+  "hyperparameters": {
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "subsample": 0.8,
+    "colsample_bytree": 0.9,
+    "min_child_weight": 1,
+    "gamma": 0.1,
+    "objective": "reg:squarederror",
+    "eval_metric": "rmse",
+    "random_state": 42
+  },
+  "performance_metrics": {
+    "rmse": 0.5333447363888777,
+    "mae": 0.1772110730254718,
+    "r2_score": 0.9930338990637522,
+    "mean_actual": 4.356361581920904,
+    "mean_predicted": 4.374443531036377,
+    "std_actual": 6.390180592506892,
+    "std_predicted": 6.397172927856445
+  },
+  "n_features": 13,
+  "training_date": "2025-10-03T20:42:16.042022"
+}

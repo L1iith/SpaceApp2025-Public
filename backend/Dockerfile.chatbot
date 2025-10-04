@@ -1,0 +1,30 @@
+# Lightweight Dockerfile for chatbot development (without heavy ML dependencies)
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install minimal system dependencies
+RUN apt-get update && apt-get install -y \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy and install minimal requirements
+COPY requirements-minimal.txt .
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements-minimal.txt
+
+# Copy application code
+COPY . .
+
+# Create directories
+RUN mkdir -p /app/models /app/data/processed
+
+# Environment variables
+ENV MODEL_PATH=/app/models
+ENV DATA_PATH=/app/data
+ENV PYTHONPATH=/app
+
+EXPOSE 8000
+
+# Start the application
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]

@@ -1,0 +1,34 @@
+{
+  "total_samples": 7585,
+  "n_features": 21,
+  "train_samples": 5309,
+  "val_samples": 1138,
+  "test_samples": 1138,
+  "class_distribution": {
+    "confirmed": 2746,
+    "false_positive": 4839
+  },
+  "feature_names": [
+    "koi_fpflag_nt",
+    "koi_fpflag_ss",
+    "koi_fpflag_co",
+    "koi_fpflag_ec",
+    "koi_period",
+    "koi_depth",
+    "koi_duration",
+    "koi_ingress",
+    "koi_impact",
+    "koi_model_snr",
+    "koi_max_mult_ev",
+    "koi_slogg",
+    "koi_srad",
+    "koi_smass",
+    "koi_prad",
+    "koi_teq",
+    "duration_period_ratio",
+    "log_depth",
+    "stellar_density",
+    "planet_star_radius_ratio",
+    "koi_ingress_missing"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "model_type": "XGBoostClassifier",
+  "target": "habitability_binary",
+  "version": "1.0.0",
+  "feature_names": [
+    "koi_srad",
+    "koi_smass",
+    "koi_period",
+    "koi_depth",
+    "koi_duration",
+    "koi_prad",
+    "koi_teq",
+    "koi_impact",
+    "planet_star_radius_ratio",
+    "stellar_density",
+    "duration_period_ratio",
+    "koi_model_snr"
+  ],
+  "hyperparameters": {
+    "max_depth": 6,
+    "learning_rate": 0.08,
+    "n_estimators": 250,
+    "subsample": 0.85,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 2,
+    "gamma": 0.1,
+    "scale_pos_weight": 20.69078947368421,
+    "objective": "binary:logistic",
+    "eval_metric": "auc",
+    "random_state": 42
+  },
+  "performance_metrics": {
+    "accuracy": 0.9985974754558204,
+    "precision": 0.96875,
+    "recall": 1.0,
+    "roc_auc": 0.999952700785167,
+    "confusion_matrix": [
+      [
+        681,
+        1
+      ],
+      [
+        0,
+        31
+      ]
+    ],
+    "class_distribution": [
+      682,
+      31
+    ],
+    "habitable_percentage": 4.3478260869565215
+  },
+  "habitability_criteria": {
+    "temperature_range_k": [
+      200,
+      350
+    ],
+    "insolation_range_earth_flux": [
+      0.25,
+      2.0
+    ],
+    "max_rocky_radius_earth_radii": 2.0
+  },
+  "n_features": 12,
+  "training_date": "2025-10-03T20:43:40.698140"
+}
